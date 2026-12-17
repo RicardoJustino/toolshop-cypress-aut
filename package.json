@@ -1,0 +1,31 @@
+{
+  "name": "toolshop-cypress-aut",
+  "version": "1.0.0",
+  "description": "End-to-end and data-driven test automation portfolio with Cypress and TypeScript against Practice Software Testing (Toolshop).",
+  "private": true,
+  "scripts": {
+    "cy:open": "npm run ddt:build && cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "ddt:build": "ts-node scripts/convert-excel-to-json.ts",
+    "precy:run": "npm run ddt:build"
+  },
+  "keywords": [
+    "cypress",
+    "typescript",
+    "test-automation",
+    "e2e",
+    "data-driven-testing",
+    "page-object-model",
+    "toolshop"
+  ],
+  "author": "Ricardo Justino Alves",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "cypress": "^16.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2",
+    "xlsx": "^0.18.5"
+  }
+}
